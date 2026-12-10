@@ -9,7 +9,7 @@
 
 VPN Bar automatically uses **Russian when Russian is the primary language in macOS** and **English for every other system language**. Settings include launch at login, automatic reconnect, and optional auto-connect when Wi‑Fi becomes available.
 
-[Installer (.pkg)](https://github.com/alexus121/vpn-bar-macos/releases/download/v1.1.0-beta/VPN.Bar.Installer.pkg) · [App archive (.zip)](https://github.com/alexus121/vpn-bar-macos/releases/download/v1.1.0-beta/VPN.Bar.app.zip) · [Complete project (.zip)](https://github.com/alexus121/vpn-bar-macos/releases/download/v1.1.0-beta/VPN.Bar.Project.zip)
+[VPN Bar 1.1.1 installer (.pkg)](https://github.com/alexus121/vpn-bar-macos/raw/refs/heads/main/downloads/VPN-Bar-1.1.1-Installer.pkg) · [App archive (.zip)](https://github.com/alexus121/vpn-bar-macos/raw/refs/heads/main/downloads/VPN-Bar-1.1.1.app.zip) · [Complete project (.zip)](https://github.com/alexus121/vpn-bar-macos/releases/download/v1.1.0-beta/VPN.Bar.Project.zip)
 
 ## Реальные скриншоты / Screenshots from macOS
 
@@ -49,7 +49,7 @@ VPN Bar позволяет быстро включать и выключать V
 ### Совместимость и примечания
 
 - macOS 13 или новее; сборка содержит версии для Apple silicon и Intel.
-- Поддерживаются профили, отображаемые командой `scutil --nc list`. VPN-клиенты, которые работают только внутри собственного приложения и не добавляют системный профиль macOS, не отображаются.
+- Поддерживаются профили из `scutil --nc list`, в том числе разные системные типы VPN, например IPSec и Network Extension. VPN-клиенты, которые работают только внутри собственного приложения и не добавляют системный профиль macOS, не отображаются.
 - VPN Bar не хранит пароли: подключением управляет macOS с использованием сохранённых системных данных.
 - macOS может попросить отдельно разрешить автозапуск в **Системные настройки → Основные → Объекты входа**.
 - Эта тестовая сборка не подписана сертификатом Developer ID и не нотариализована Apple. При первом запуске macOS может показать предупреждение безопасности.
@@ -74,7 +74,7 @@ The interface language is selected automatically: VPN Bar uses Russian when Russ
 ### Compatibility and notes
 
 - macOS 13 or later; the build includes Apple silicon and Intel versions.
-- VPN Bar detects profiles listed by `scutil --nc list`. VPN clients that only manage tunnels inside their own app and do not create a macOS system profile are not listed.
+- VPN Bar detects profiles listed by `scutil --nc list`, including different system VPN types such as IPSec and Network Extension profiles. VPN clients that only manage tunnels inside their own app and do not create a macOS system profile are not listed.
 - VPN Bar does not store passwords. macOS manages the connection and uses credentials saved in the system.
 - macOS may ask you to approve launch at login in **System Settings → General → Login Items**.
 - This test build is not signed with a Developer ID certificate or notarized by Apple. macOS may show a security warning on first launch.
