@@ -9,7 +9,7 @@
 
 VPN Bar automatically uses **Russian when Russian is the primary language in macOS** and **English for every other system language**. Settings include launch at login, automatic reconnect, and optional auto-connect when Wi‑Fi becomes available.
 
-[VPN Bar 1.1.1 installer (.pkg)](https://github.com/alexus121/vpn-bar-macos/raw/refs/heads/main/downloads/VPN-Bar-1.1.1-Installer.pkg) · [App archive (.zip)](https://github.com/alexus121/vpn-bar-macos/raw/refs/heads/main/downloads/VPN-Bar-1.1.1.app.zip) · [Complete project (.zip)](https://github.com/alexus121/vpn-bar-macos/releases/download/v1.1.0-beta/VPN.Bar.Project.zip)
+[VPN Bar 1.1.1 installer (.pkg)](https://raw.githubusercontent.com/alexus121/vpn-bar-macos/main/downloads/VPN-Bar-1.1.1-Installer.pkg) · [App archive (.zip)](https://raw.githubusercontent.com/alexus121/vpn-bar-macos/main/downloads/VPN-Bar-1.1.1.app.zip) · [Complete project (.zip)](https://github.com/alexus121/vpn-bar-macos/releases/download/v1.1.0-beta/VPN.Bar.Project.zip)
 
 ## Реальные скриншоты / Screenshots from macOS
 
