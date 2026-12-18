@@ -1,4 +1,4 @@
-# VPN Bar 1.3.1
+# VPN Bar 1.3.2
 
 **Включайте и выключайте VPN одним кликом в строке меню macOS.** Цветной значок показывает, что VPN подключён. Правый клик открывает список профилей и настройки.
 
@@ -6,11 +6,13 @@
 
 ## Download
 
-[Установщик / Installer (.pkg)](https://github.com/alexus121/vpn-bar-macos/raw/refs/heads/main/downloads/VPN-Bar-1.3.1-Installer.pkg) · [Приложение / App (.zip)](https://github.com/alexus121/vpn-bar-macos/raw/refs/heads/main/downloads/VPN-Bar-1.3.1.app.zip) · [Полный проект / Full project (.zip)](https://github.com/alexus121/vpn-bar-macos/raw/refs/heads/main/VPN%20Bar%20Project.zip) · [Releases](https://github.com/alexus121/vpn-bar-macos/releases)
+[Установщик / Installer (.pkg)](https://github.com/alexus121/vpn-bar-macos/raw/refs/heads/main/downloads/VPN-Bar-1.3.2-Installer.pkg) · [Приложение / App (.zip)](https://github.com/alexus121/vpn-bar-macos/raw/refs/heads/main/downloads/VPN-Bar-1.3.2.app.zip) · [Полный проект / Full project (.zip)](https://github.com/alexus121/vpn-bar-macos/raw/refs/heads/main/VPN%20Bar%20Project.zip) · [Releases](https://github.com/alexus121/vpn-bar-macos/releases)
 
 macOS 13+ · Apple silicon & Intel · Русский / English
 
 ## Русский
+
+В версии 1.3.2 окно закреплено под значком в строке меню и остаётся у верхнего края при изменении размера.
 
 Сначала добавьте VPN в системных настройках macOS или через приложение провайдера. VPN Bar управляет системными профилями. Подключения, доступные только внутри приложения провайдера, могут не появиться. При обновлении закройте VPN Bar и запустите установщик или перенесите приложение из ZIP в «Программы». У сборки нет сертификата Developer ID и нотариализации Apple. macOS может показать предупреждение.
 
@@ -24,6 +26,8 @@ macOS 13+ · Apple silicon & Intel · Русский / English
 - Интерфейс на русском, если основной язык macOS русский. Для остальных языков используется английский.
 
 ## English
+
+In 1.3.2 the menu stays anchored directly below its menu bar icon as its contents resize.
 
 Add a VPN in System Settings or your provider’s app first. VPN Bar controls macOS profiles. Tunnels available only inside a provider’s app may not appear. Quit VPN Bar before updating, then run the installer or move the unzipped app to Applications. This build has no Developer ID signature or Apple notarization. macOS may show a warning.
 
