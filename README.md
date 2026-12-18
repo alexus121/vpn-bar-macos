@@ -1,15 +1,46 @@
-# VPN Bar
+# VPN Bar 1.3.0
 
-**Быстро включайте и выключайте VPN одним кликом прямо из строки меню macOS. Цвет обычного значка при подключении подстраивается под системный акцентный цвет.**  
-**Turn your VPN on or off with one quick click from the macOS menu bar. Connected standard icons follow your macOS accent color.**
+**Включайте и выключайте VPN одним кликом в строке меню macOS.** Цветной значок показывает, что VPN подключён. Правый клик открывает список профилей и настройки.
 
-**Русский:** Небольшое приложение для macOS, которое управляет системными VPN-подключениями прямо из строки меню. Левый клик переключает последний выбранный VPN; правый клик открывает список подключений и настройки.
+**Toggle your VPN with one click in the macOS menu bar.** A colored icon shows a connected VPN. Right-click for profiles and settings.
 
-**English:** A small macOS menu bar app for controlling built-in VPN profiles. Left-click toggles the last selected VPN; right-click opens the connection list and settings.
+## Download
 
-VPN Bar automatically uses **Russian when Russian is the primary language in macOS** and **English for every other system language**. Settings include launch at login, automatic reconnect, and optional auto-connect when Wi‑Fi becomes available.
+[Установщик / Installer (.pkg)](https://github.com/alexus121/vpn-bar-macos/raw/refs/heads/main/downloads/VPN-Bar-1.3.0-Installer.pkg) · [Приложение / App (.zip)](https://github.com/alexus121/vpn-bar-macos/raw/refs/heads/main/downloads/VPN-Bar-1.3.0.app.zip) · [Полный проект / Full project (.zip)](https://github.com/alexus121/vpn-bar-macos/raw/refs/heads/main/VPN%20Bar%20Project.zip) · [Releases](https://github.com/alexus121/vpn-bar-macos/releases)
 
-[VPN Bar 1.1.1 installer (.pkg)](https://raw.githubusercontent.com/alexus121/vpn-bar-macos/main/downloads/VPN-Bar-1.1.1-Installer.pkg) · [App archive (.zip)](https://raw.githubusercontent.com/alexus121/vpn-bar-macos/main/downloads/VPN-Bar-1.1.1.app.zip) · [Complete project (.zip)](https://github.com/alexus121/vpn-bar-macos/releases/download/v1.1.0-beta/VPN.Bar.Project.zip)
+macOS 13+ · Apple silicon & Intel · Русский / English
+
+## Русский
+
+Сначала добавьте VPN в системных настройках macOS или через приложение провайдера. VPN Bar управляет системными профилями. Подключения, доступные только внутри приложения провайдера, могут не появиться. При обновлении закройте VPN Bar и запустите установщик или перенесите приложение из ZIP в «Программы». У сборки нет сертификата Developer ID и нотариализации Apple. macOS может показать предупреждение.
+
+- **Левый клик** отключает активное подключение или включает последний выбранный профиль. **Правый клик** открывает меню. Щелчок снаружи или Esc закрывает его.
+- При наведении видны имя, статус и время подключения. Если macOS не сообщает время начала, отсчёт идёт с момента обнаружения подключения. Белый значок означает отключение, системный акцентный цвет — подключение. Кольцо показывает переход, «!» означает неизвестный статус. Это данные профиля, без проверки внешнего IP.
+- Нажмите звезду для добавления в избранное. Другие профили прокручиваются отдельно. При неудачной смене VPN Bar по умолчанию пробует вернуть предыдущий профиль. Между подключениями возможен перерыв.
+- Для подключённого профиля доступен таймер на 15, 30 или 60 минут. Таймер действует до выхода из программы или смены подключения. Если Mac спит, отключение выполняется после пробуждения.
+- Нажмите шестерёнку, чтобы назначить горячую клавишу (например, ⌥V), сменить значок, включить запуск при входе или уведомления об обрыве. Выбор значка доступен и по правому клику на карточке.
+- Восстановление активного VPN после сна или обрыва и подключение при появлении любой сети Wi-Fi включаются отдельно. Ручное отключение в VPN Bar приостанавливает оба правила до следующего включения. Отключение в стороннем клиенте иногда выглядит для системы как обрыв.
+- **Диагностика** показывает сводку и последние 15 событий без имён и адресов. **Проверить обновления** по запросу получает номер версии с GitHub. Загрузка и установка выполняются вручную.
+- Интерфейс на русском, если основной язык macOS русский. Для остальных языков используется английский.
+
+## English
+
+Add a VPN in System Settings or your provider’s app first. VPN Bar controls macOS profiles. Tunnels available only inside a provider’s app may not appear. Quit VPN Bar before updating, then run the installer or move the unzipped app to Applications. This build has no Developer ID signature or Apple notarization. macOS may show a warning.
+
+- **Left-click** to stop the active connection or start the last selected profile. **Right-click** to open the menu. Click outside or press Esc to dismiss.
+- Hover for the name, status and elapsed time. If macOS provides no start time, the clock starts at detection. Standard icons are white when off and use the system accent when connected. A ring shows transitions. “!” means unknown. Status reflects the profile, with no external IP check.
+- Star favorites to put them first. Only the list of other profiles scrolls. A failed switch triggers an optional attempt to restore the previous connection, enabled by default. Switching can interrupt connectivity.
+- Schedule disconnection after 15, 30 or 60 minutes. The timer ends on quit or connection change. If the Mac sleeps past the deadline, disconnection is attempted on wake.
+- Use the gear to set a global shortcut (such as ⌥V), choose an icon, launch at login or enable drop alerts. Right-click a connection card to change the icon directly.
+- Restoring an active VPN after sleep or a drop and connecting on any Wi-Fi are separate options. Disconnecting manually in VPN Bar pauses both until you reconnect. Disconnecting in another client may look like a network drop.
+- **Diagnostics** shows a summary and the last 15 events without names or addresses. **Check for updates** fetches a version number from GitHub on demand. Download and installation are manual.
+- Russian is used when it is the primary language in macOS. All other languages default to English.
+
+## Сборка / Build
+
+`bash Scripts/build-and-package.sh` · macOS, Xcode. Готовые файлы находятся в папке `dist`. The app and installer are written to `dist`.
+
+*Скриншоты предыдущей версии. В 1.3.0 меню обновлено. / Screenshots show an earlier version. The menu changed in 1.3.0.*
 
 ## Реальные скриншоты / Screenshots from macOS
 
@@ -25,56 +56,7 @@ VPN Bar automatically uses **Russian when Russian is the primary language in mac
 
 ### VPN отключён / VPN disconnected
 
-![VPN Bar disconnected: closed lock in the macOS menu bar](vpn-disconnected-menubar.png)
+![VPN Bar disconnected: white lock in the macOS menu bar](vpn-disconnected-menubar.png)
 
-*Это скриншоты приложения в macOS: синий открытый замок показывает подключённое состояние, белый закрытый замок — отключённое. / These are screenshots of the app on macOS: the blue open lock indicates a connected VPN, and the white closed lock indicates it is disconnected.*
+*Это скриншоты приложения в macOS: синий открытый замок показывает подключённое состояние, белый замок — отключённое. / These are screenshots of the app on macOS: the blue open lock indicates a connected VPN, and the white lock indicates it is disconnected.*
 
-## Русский
-
-### Что это
-
-VPN Bar позволяет быстро включать и выключать VPN-профили macOS, не открывая Системные настройки. Если подключений несколько, можно выбрать нужное из панели приложения. Цвет обычного значка при подключении подстраивается под акцентный цвет macOS; обезьянка сохраняет свои исходные варианты оформления.
-
-Язык интерфейса выбирается автоматически: если основным языком macOS установлен русский, приложение будет на русском; при любом другом языке — на английском.
-
-### Как пользоваться
-
-1. Скачайте [установщик (.pkg)](https://github.com/alexus121/vpn-bar-macos/releases/download/v1.1.0-beta/VPN.Bar.Installer.pkg) или [архив приложения (.zip)](https://github.com/alexus121/vpn-bar-macos/releases/download/v1.1.0-beta/VPN.Bar.app.zip) из релиза. В архиве полного проекта установочные файлы находятся в папке `dist`.
-2. Добавьте VPN-профиль в **Системные настройки → VPN**. Приложение видит системные профили macOS.
-3. Запустите VPN Bar. **Левый клик** по значку в строке меню включает или выключает последний выбранный VPN; если VPN уже подключён, клик переключает активное подключение.
-4. **Правый клик** по значку открывает панель со списком VPN. Выберите другой профиль, чтобы подключиться к нему.
-5. Чтобы сменить значок, нажмите правой кнопкой на карточку подключения в панели и выберите **«Сменить значок»**. В сетке выбора значков показаны только изображения, без подписей.
-6. Нажмите **«Настройки»** внизу панели, чтобы включить запуск при входе в macOS, переподключение после сна или восстановления сети, а также необязательное подключение при появлении Wi‑Fi. Настройка Wi‑Fi подключает последний выбранный VPN при появлении любой Wi‑Fi сети.
-
-### Совместимость и примечания
-
-- macOS 13 или новее; сборка содержит версии для Apple silicon и Intel.
-- Поддерживаются профили из `scutil --nc list`, в том числе разные системные типы VPN, например IPSec и Network Extension. VPN-клиенты, которые работают только внутри собственного приложения и не добавляют системный профиль macOS, не отображаются.
-- VPN Bar не хранит пароли: подключением управляет macOS с использованием сохранённых системных данных.
-- macOS может попросить отдельно разрешить автозапуск в **Системные настройки → Основные → Объекты входа**.
-- Эта тестовая сборка не подписана сертификатом Developer ID и не нотариализована Apple. При первом запуске macOS может показать предупреждение безопасности.
-
-## English
-
-### What it is
-
-VPN Bar lets you quickly turn macOS VPN profiles on or off without opening System Settings. When you have multiple profiles, choose one from the app panel. The connected color of regular icons follows the macOS accent color; the monkey keeps its original artwork and colors.
-
-The interface language is selected automatically: VPN Bar uses Russian when Russian is the primary macOS language, and English for every other language.
-
-### How to use it
-
-1. Download the [installer (.pkg)](https://github.com/alexus121/vpn-bar-macos/releases/download/v1.1.0-beta/VPN.Bar.Installer.pkg) or [app archive (.zip)](https://github.com/alexus121/vpn-bar-macos/releases/download/v1.1.0-beta/VPN.Bar.app.zip) from the release. In the complete project archive, installation files are in `dist`.
-2. Add a VPN profile in **System Settings → VPN**. VPN Bar works with profiles managed by macOS.
-3. Open VPN Bar. **Left-click** its menu bar icon to toggle the last selected VPN; if a VPN is already connected, the click toggles the active connection.
-4. **Right-click** the menu bar icon to open the VPN list. Choose another profile to connect to it.
-5. To change the menu bar icon, right-click the connection card in the panel and choose **“Change Icon.”** The icon grid has no captions.
-6. Click **Settings** at the bottom of the panel to enable launch at login, reconnect after sleep or network recovery, and optional connection when Wi‑Fi becomes available. The Wi‑Fi option connects the last selected VPN on any Wi‑Fi network.
-
-### Compatibility and notes
-
-- macOS 13 or later; the build includes Apple silicon and Intel versions.
-- VPN Bar detects profiles listed by `scutil --nc list`, including different system VPN types such as IPSec and Network Extension profiles. VPN clients that only manage tunnels inside their own app and do not create a macOS system profile are not listed.
-- VPN Bar does not store passwords. macOS manages the connection and uses credentials saved in the system.
-- macOS may ask you to approve launch at login in **System Settings → General → Login Items**.
-- This test build is not signed with a Developer ID certificate or notarized by Apple. macOS may show a security warning on first launch.
