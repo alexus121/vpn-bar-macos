@@ -1,4 +1,4 @@
-# VPN Bar 1.3.0
+# VPN Bar 1.3.1
 
 **Включайте и выключайте VPN одним кликом в строке меню macOS.** Цветной значок показывает, что VPN подключён. Правый клик открывает список профилей и настройки.
 
@@ -6,7 +6,7 @@
 
 ## Download
 
-[Установщик / Installer (.pkg)](https://github.com/alexus121/vpn-bar-macos/raw/refs/heads/main/downloads/VPN-Bar-1.3.0-Installer.pkg) · [Приложение / App (.zip)](https://github.com/alexus121/vpn-bar-macos/raw/refs/heads/main/downloads/VPN-Bar-1.3.0.app.zip) · [Полный проект / Full project (.zip)](https://github.com/alexus121/vpn-bar-macos/raw/refs/heads/main/VPN%20Bar%20Project.zip) · [Releases](https://github.com/alexus121/vpn-bar-macos/releases)
+[Установщик / Installer (.pkg)](https://github.com/alexus121/vpn-bar-macos/raw/refs/heads/main/downloads/VPN-Bar-1.3.1-Installer.pkg) · [Приложение / App (.zip)](https://github.com/alexus121/vpn-bar-macos/raw/refs/heads/main/downloads/VPN-Bar-1.3.1.app.zip) · [Полный проект / Full project (.zip)](https://github.com/alexus121/vpn-bar-macos/raw/refs/heads/main/VPN%20Bar%20Project.zip) · [Releases](https://github.com/alexus121/vpn-bar-macos/releases)
 
 macOS 13+ · Apple silicon & Intel · Русский / English
 
@@ -40,7 +40,7 @@ Add a VPN in System Settings or your provider’s app first. VPN Bar controls ma
 
 `bash Scripts/build-and-package.sh` · macOS, Xcode. Готовые файлы находятся в папке `dist`. The app and installer are written to `dist`.
 
-*Скриншоты предыдущей версии. В 1.3.0 меню обновлено. / Screenshots show an earlier version. The menu changed in 1.3.0.*
+*Скриншоты предыдущей версии. В 1.3.1 меню обновлено. / Screenshots show an earlier version. The menu changed in 1.3.1.*
 
 ## Реальные скриншоты / Screenshots from macOS
 
